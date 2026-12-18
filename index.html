@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Dream Archive | Where Imagination Lives</title>
+
+    <meta name="description" content="Enter The Dream Archive, an enchanting interactive world filled with magical gardens, mysterious doors and beautiful discoveries.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600&family=Italiana&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Magical Background -->
+    <div class="background-glow"></div>
+    <div class="stars-container" id="starsContainer"></div>
+
+    <!-- Floating Particles -->
+    <div class="particles-container" id="particlesContainer"></div>
+
+
+    <!-- Navigation -->
+    <header class="main-header">
+
+        <a href="#" class="logo">
+            <span class="logo-icon">✧</span>
+            DREAM ARCHIVE
+        </a>
+
+        <nav class="navigation">
+
+            <a href="#home">Home</a>
+            <a href="#discover">Discover</a>
+            <a href="#about">Our Story</a>
+
+        </nav>
+
+        <button class="sound-button" id="soundButton" aria-label="Toggle sound">
+            <i class="fa-solid fa-volume-high"></i>
+        </button>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <main>
+
+        <section class="hero-section" id="home">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">
+                    ✧ A WORLD BEYOND IMAGINATION ✧
+                </p>
+
+                <h1>
+                    THE DREAM
+                    <span>ARCHIVE</span>
+                </h1>
+
+                <p class="hero-description">
+                    Somewhere between reality and imagination,
+                    a magical world is waiting to be discovered.
+                </p>
+
+                <button class="enter-button" id="openStory">
+
+                    <span>Open Your Story</span>
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+                <p class="hero-note">
+                    Every dream begins with a little curiosity.
+                </p>
+
+            </div>
+
+
+            <!-- Magical Book -->
+            <div class="book-scene">
+
+                <div class="book-glow"></div>
+
+                <div class="magical-book" id="magicalBook">
+
+                    <div class="book-cover">
+
+                        <div class="book-border">
+
+                            <span class="book-decoration">✧</span>
+
+                            <h2>
+                                THE
+                                <span>DREAM</span>
+                                ARCHIVE
+                            </h2>
+
+                            <p>Volume I</p>
+
+                            <div class="book-symbol">❋</div>
+
+                        </div>
+
+                    </div>
+
+                    <div class="book-pages"></div>
+
+                </div>
+
+                <div class="floating-moon">☾</div>
+                <div class="floating-star star-one">✦</div>
+                <div class="floating-star star-two">✧</div>
+                <div class="floating-star star-three">✦</div>
+
+            </div>
+
+        </section>
+
+<!-- DISCOVER SECTION -->
+<section class="discover-section" id="discover">
+        
+
+
+    <div class="section-heading">
+
+        <p>✧ THE UNKNOWN AWAITS ✧</p>
+
+        <h2>
+            Discover the <span>Unimaginable</span>
+        </h2>
+
+        <p>A little magic is waiting to be discovered.</p>
+
+    </div>
+
+    <div class="worlds-container">
+
+        <!-- BLOOM GARDEN CARD -->
+        <div class="world-card bloom-world">
+
+            <div class="world-icon">🌷</div>
+
+            <h3>The Bloom Garden</h3>
+
+            <div class="world-card-divider">✧ ❋ ✧</div>
+
+            <p>
+                A magical garden where every flower holds a secret,
+                symbolising Amara's courage, growth and beautiful
+                new beginnings.
+            </p>
+
+            <button class="discover-button" data-world="bloom">
+                Explore World
+                <i class="fa-solid fa-arrow-right"></i>
+            </button>
+
+        </div>
+
+        <!-- MAGICAL WELCOME MESSAGE -->
+        <div class="garden-welcome">
+
+            <div class="welcome-decoration">✧ ❋ ✧</div>
+
+            <p class="welcome-eyebrow">
+                A MESSAGE FROM THE GARDEN
+            </p>
+
+            <h2>
+                Every flower holds a story.
+                <span>Every story holds a little magic.</span>
+            </h2>
+
+            <p class="welcome-message">
+                And every new beginning deserves a chance to bloom.
+            </p>
+
+            <div class="welcome-divider">
+                ✦ ───────── ✦
+            </div>
+
+            <span class="welcome-signature">
+                Let your imagination wander.
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="main-footer">
+
+        <p>Made with imagination and a little magic ✨</p>
+
+        <span>THE DREAM ARCHIVE © 2026</span>
+
+    </footer>
+
+
+    <!-- =====================================
+         THE DREAM ARCHIVE STORY READER
+    ====================================== -->
+
+    <!-- =====================================
+     AMARA'S STORY COVER SCREEN
+====================================== -->
+
+<div class="story-cover-screen" id="storyCoverScreen">
+
+    <button class="cover-close" id="closeStoryCover" aria-label="Close cover">
+        <i class="fa-solid fa-xmark"></i>
+    </button>
+
+    <div class="story-cover-wrapper">
+
+        <img
+            src="images/story-cover.png"
+            alt="The Girl They Threw Away - A magical story of hope, courage and love"
+            class="story-cover-image"
+        >
+
+        <button class="begin-story-button" id="beginStoryFromCover">
+            <i class="fa-solid fa-book-open"></i>
+            Open Story
+            <i class="fa-solid fa-sparkles"></i>
+        </button>
+
+    </div>
+
+</div>
+
+    <div class="story-reader" id="storyReader">
+
+        <!-- Close Story -->
+        <button class="close-story" id="closeStory" aria-label="Close story">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="story-reader-container">
+
+            <div class="story-heading">
+
+                <p>✧ THE DREAM ARCHIVE ✧</p>
+
+                <h2>A Story of <span>Hope & Destiny</span></h2>
+
+            </div>
+
+
+            <!-- OPEN BOOK -->
+            <div class="open-book">
+
+                <!-- LEFT PAGE -->
+                <div class="story-page left-page">
+
+                    <div class="page-content">
+
+                        <p class="chapter-number" id="chapterNumber">
+                            CHAPTER 1
+                        </p>
+
+                        <h2 id="chapterTitle">
+                            The Abandoned Child
+                        </h2>
+
+                        <div class="chapter-divider">
+                            ✧ ❋ ✧
+                        </div>
+
+                        <p id="chapterText">
+                            Every beautiful story begins somewhere...
+                        </p>
+
+                    </div>
+
+                    <span class="page-number" id="leftPageNumber">1</span>
+
+                </div>
+
+
+                <!-- RIGHT PAGE -->
+                <div class="story-page right-page">
+
+                    <div class="page-content illustration-content">
+
+                        <div class="story-illustration" id="storyIllustration">
+                            🌧️
+                        </div>
+
+                        <p class="illustration-caption" id="illustrationCaption">
+                            Every dream begins with a little hope.
+                        </p>
+
+                        <div class="illustration-decoration">
+                            ✧ ☾ ✧
+                        </div>
+
+                    </div>
+
+                    <span class="page-number" id="rightPageNumber">2</span>
+
+                </div>
+
+            </div>
+
+
+            <!-- STORY PROGRESS -->
+            <div class="story-progress-container">
+
+                <div class="story-progress-track">
+
+                    <div class="story-progress" id="storyProgress"></div>
+
+                </div>
+
+                <p>YOUR JOURNEY THROUGH THE STORY</p>
+
+            </div>
+
+
+            <!-- CHAPTER NAVIGATION -->
+            <div class="story-navigation">
+
+                <button id="previousChapter" class="story-nav-button">
+
+                    <i class="fa-solid fa-arrow-left"></i>
+
+                    Previous
+
+                </button>
+
+
+                <span class="story-navigation-symbol">✧</span>
+
+
+                <button id="nextChapter" class="story-nav-button">
+
+                    Next Chapter
+
+                    <i class="fa-solid fa-arrow-right"></i>
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================
+         WORLD DISCOVERY OVERLAY
+    ====================================== -->
+
+<!-- =====================================
+     MAGICAL WORLD EXPERIENCE
+===================================== -->
+
+<div class="world-overlay" id="worldOverlay">
+
+    <button class="close-world" id="closeWorld" aria-label="Close world">
+        <i class="fa-solid fa-xmark"></i>
+    </button>
+
+    <div class="world-overlay-content">
+
+        <div class="overlay-icon" id="overlayIcon">🌷</div>
+
+        <p>WELCOME TO ANOTHER WORLD</p>
+
+        <h2 id="overlayTitle">The Bloom Garden</h2>
+
+        <p id="overlayDescription">
+            A magical place waiting to be explored.
+        </p>
+
+        <button id="exploreWorld">
+            Begin Exploring ✧
+        </button>
+
+        <!-- BLOOM GARDEN EXPERIENCE -->
+        <div class="bloom-garden-experience" id="bloomGardenExperience">
+
+            <h3>A Garden of Beautiful Meanings</h3>
+
+            <p class="garden-intro">
+                Every flower carries a little reminder that even after
+                difficult seasons, something beautiful can grow.
+            </p>
+<div class="garden-flowers">
+
+    <button class="garden-flower" data-flower="hope">
+        <span>🌸</span>
+        <small>Hope</small>
+    </button>
+
+    <button class="garden-flower" data-flower="courage">
+        <span>💜</span>
+        <small>Courage</small>
+    </button>
+
+    <button class="garden-flower" data-flower="kindness">
+        <span>🌼</span>
+        <small>Kindness</small>
+    </button>
+
+    <button class="garden-flower" data-flower="forgiveness">
+        <span>🌹</span>
+        <small>Forgiveness</small>
+    </button>
+
+    <button class="garden-flower" data-flower="beginnings">
+        <span>🌷</span>
+        <small>New Beginnings</small>
+    </button>
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- KINDNESS DISCOVERY -->
+<div class="memory-petal flower-discovery" id="kindnessDiscovery">
+
+    <div class="memory-flower">🌼</div>
+
+    <span class="memory-label">A BEAUTIFUL MEMORY</span>
+
+    <h3>A Little Act That Changed Everything</h3>
+
+    <p>
+        When Eliana needed someone, Amara never stopped to
+        consider what she might receive in return.
+
+        She simply saw a little girl who needed help.
+
+        Her kindness became the beginning of an unexpected
+        friendship and a future she never imagined.
+    </p>
+
+    <div class="memory-drawing">🧸</div>
+
+    <span class="memory-signature">
+        Sometimes the smallest acts of kindness create the biggest miracles. ✨
+    </span>
+
+</div>
+
+
+<!-- FORGIVENESS DISCOVERY -->
+<div class="memory-petal flower-discovery" id="forgivenessDiscovery">
+
+    <div class="memory-flower">🌹</div>
+
+    <span class="memory-label">A LESSON ABOUT HEALING</span>
+
+    <h3>The Freedom of Letting Go</h3>
+
+    <p>
+        Amara carried memories of people who had hurt her.
+
+        With time, she learned that forgiveness was not
+        pretending that nothing had happened.
+
+        It was choosing peace without forgetting her worth.
+
+        She understood that she could let go of bitterness
+        while still protecting her heart.
+    </p>
+
+    <div class="memory-drawing">🕊️</div>
+
+    <span class="memory-signature">
+        Forgiveness can free your heart without removing your boundaries. ✨
+    </span>
+
+</div>
+
+
+<!-- NEW BEGINNINGS DISCOVERY -->
+<div class="memory-petal flower-discovery" id="beginningsDiscovery">
+
+    <div class="memory-flower">🌷</div>
+
+    <span class="memory-label">THE BEAUTY OF A NEW CHAPTER</span>
+
+    <h3>The Garden She Built</h3>
+
+    <p>
+        Amara once wondered whether she would ever find a
+        place where she truly belonged.
+
+        Years later, she created The Silver Star Foundation,
+        a home where children could find the love, safety
+        and opportunities she once dreamed of.
+
+        The little girl who once searched for a home
+        became the woman who created one for others.
+    </p>
+
+    <div class="memory-drawing">🏡</div>
+
+    <span class="memory-signature">
+        Your past may shape your story, but it does not have to write your ending. ✨
+    </span>
+
+</div>
+
+<!-- FLOWER MESSAGE -->
+<div class="flower-message" id="flowerMessage" aria-live="polite">
+    <p>Choose a flower to discover its meaning ✨</p>
+</div>
+
+<!-- AMARA'S HIDDEN MEMORY -->
+<div class="memory-petal" id="memoryPetal">
+
+    <div class="memory-flower">🌸</div>
+
+    <span class="memory-label">
+        A MEMORY FROM AMARA'S CHILDHOOD
+    </span>
+
+    <h3>The Little Girl Who Never Stopped Dreaming</h3>
+
+    <p>
+        Once upon a time, a little girl drew a house with three
+        people standing outside it.
+
+        She had never known what having a family felt like,
+        but she kept drawing one anyway.
+
+        Somewhere inside her heart, she believed that one day,
+        someone would call her home.
+    </p>
+
+    <div class="memory-drawing">🏡</div>
+
+    <span class="memory-signature">
+        Some dreams simply take longer to bloom. ✨
+    </span>
+
+    <!-- AMARA'S SECRET LETTER -->
+    <div class="secret-letter">
+
+        <div class="letter-icon">✉️</div>
+
+        <p class="letter-intro">A little wish from Amara...</p>
+
+        <button
+            class="read-wish-button"
+            id="readWishButton"
+            type="button">
+            Read the little girl's wish ✨
+        </button>
+
+        <div class="wish-content" id="wishContent">
+
+            <h3>Dear Future Me,</h3>
+
+            <p>
+                I hope one day I find a place where I belong.
+
+                Somewhere I don't have to wonder whether I am wanted.
+                Somewhere I can laugh freely, feel safe, and finally
+                call someone family.
+
+                I don't know when that day will come, but I promise
+                myself that I will never stop dreaming.
+
+                Maybe, just maybe, beautiful things are waiting for me.
+            </p>
+
+            <span>With love, Little Amara ♡</span>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- COURAGE DISCOVERY -->
+<div class="flower-discovery" id="courageDiscovery">
+
+    <div class="discovery-symbol">💜</div>
+
+    <span class="discovery-label">A LESSON FROM AMARA'S JOURNEY</span>
+
+    <h3>The Strength Within</h3>
+
+    <p>
+        There was a time when Amara believed that staying silent
+        was the only way to keep the peace.
+
+        But one day, she discovered something powerful:
+        her voice mattered too.
+
+        She learned that being kind did not mean allowing
+        others to treat her unfairly.
+
+        And being strong did not mean never feeling afraid.
+    </p>
+
+    <div class="discovery-quote">
+        "You are stronger than the things that tried to break your spirit."
+    </div>
+
+</div>
+
+
+<!-- KINDNESS DISCOVERY -->
+<div class="flower-discovery" id="kindnessDiscovery">
+
+    <div class="discovery-symbol">🌼</div>
+
+    <span class="discovery-label">A BEAUTIFUL MEMORY</span>
+
+    <h3>A Little Act That Changed Everything</h3>
+
+    <p>
+        When Eliana needed someone, Amara never stopped
+        to consider what she might receive in return.
+
+        She simply saw a little girl who needed help.
+
+        Her kindness became the beginning of an unexpected
+        connection, reminding everyone that compassion
+        can create beautiful bonds.
+    </p>
+
+    <div class="discovery-quote">
+        "Sometimes the smallest acts of kindness leave the biggest footprints."
+    </div>
+
+</div>
+
+
+<!-- FORGIVENESS DISCOVERY -->
+<div class="flower-discovery" id="forgivenessDiscovery">
+
+    <div class="discovery-symbol">🌹</div>
+
+    <span class="discovery-label">A LESSON ABOUT HEALING</span>
+
+    <h3>The Unburdened Heart</h3>
+
+    <p>
+        Amara eventually understood that carrying yesterday's
+        pain would not change yesterday.
+
+        She chose to make peace with parts of her past.
+
+        But she also learned that forgiveness did not require
+        her to return to places where she was not valued.
+
+        She could wish others well and still choose a different path.
+    </p>
+
+    <div class="discovery-quote">
+        "Forgiveness can free your heart without reopening every door."
+    </div>
+
+</div>
+
+
+<!-- NEW BEGINNINGS DISCOVERY -->
+<div class="flower-discovery" id="beginningsDiscovery">
+
+    <div class="discovery-symbol">🌷</div>
+
+    <span class="discovery-label">A GLIMPSE INTO THE FUTURE</span>
+
+    <h3>A Garden Beyond Yesterday</h3>
+
+    <p>
+        Years later, Amara created something beautiful.
+
+        She founded The Silver Star Foundation,
+        a place where children could find encouragement,
+        opportunity and people who believed in them.
+
+        The little girl who once dreamed of belonging
+        had grown into a woman helping others discover
+        that they belonged too.
+    </p>
+
+    <div class="discovery-quote">
+        "Sometimes the most beautiful ending is the beginning
+        you create for someone else."
+    </div>
+
+</div>
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>
